@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Digital Automation Kit | AUTOMATE</title>
+  <meta name="description" content="Turn comments into sales on autopilot. The Digital Automation Kit includes ManyChat DM scripts, Stripe checkout setup, delivery automation, a 6-email sequence, and a launch checklist. $37.">
+  <meta name="theme-color" content="#050814">
+  <link rel="canonical" href="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/">
+  <meta property="og:title" content="Digital Automation Kit | AUTOMATE">
+  <meta property="og:description" content="Turn comments into sales on autopilot. Ready-to-use DM scripts, checkout setup, and email sequences for $37.">
+  <meta property="og:image" content="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Digital Automation Kit | AUTOMATE">
+  <meta name="twitter:description" content="Turn comments into sales on autopilot. Ready-to-use DM scripts, checkout setup, and email sequences for $37.">
+  <meta name="twitter:image" content="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/og.jpg">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050814;
+      --navy: #0a1224;
+      --cyan: #22D3EE;
+      --cyan-2: #67E8F9;
+      --violet: #8B5CF6;
+      --white: #ffffff;
+      --text: #E8EEF8;
+      --muted: #9AA8C2;
+      --card: rgba(255,255,255,0.045);
+      --stroke: rgba(255,255,255,0.10);
+      --radius: 20px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Montserrat, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background:
+        radial-gradient(900px 500px at 10% -10%, rgba(34,211,238,0.16), transparent 60%),
+        radial-gradient(800px 520px at 100% 8%, rgba(139,92,246,0.18), transparent 58%),
+        radial-gradient(700px 400px at 50% 110%, rgba(139,92,246,0.10), transparent 60%),
+        linear-gradient(180deg, #050814 0%, #070c1a 40%, #0a1224 100%);
+    }
+    a { color: var(--cyan); }
+    img { max-width: 100%; height: auto; display: block; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header {
+      padding: 22px 0 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      box-shadow: 0 0 24px rgba(34,211,238,0.25);
+    }
+    .brand-name {
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      font-size: 0.95rem;
+    }
+    .hero { padding: 36px 0 64px; text-align: center; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 18px;
+    }
+    h1, h2, h3 { color: var(--white); letter-spacing: -0.03em; line-height: 1.12; }
+    h1 {
+      font-size: clamp(2.05rem, 8.2vw, 3.7rem);
+      font-weight: 800;
+      max-width: 16ch;
+      margin: 0 auto 18px;
+    }
+    .subhead {
+      font-size: clamp(1rem, 2.4vw, 1.15rem);
+      color: var(--muted);
+      font-weight: 500;
+      max-width: 40rem;
+      margin: 0 auto 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--cyan);
+      color: #041018;
+      font-weight: 800;
+      font-size: 1.05rem;
+      border-radius: 999px;
+      padding: 16px 32px;
+      text-decoration: none;
+      box-shadow: 0 8px 32px rgba(34,211,238,0.32);
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { background: var(--cyan-2); transform: translateY(-1px); }
+    .btn:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+    .btn-lg { min-width: min(100%, 320px); padding: 18px 36px; font-size: 1.08rem; }
+    .fineprint {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    section { padding: 24px 0 64px; }
+    .section-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 10px;
+    }
+    h2 { font-size: clamp(1.6rem, 4.5vw, 2.25rem); font-weight: 800; margin-bottom: 14px; }
+    .lede { color: var(--muted); font-weight: 500; max-width: 38rem; margin-bottom: 28px; }
+    .grid-3, .grid-2, .kit-grid, .audience { display: grid; gap: 16px; }
+    .grid-3 { grid-template-columns: 1fr; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
+      padding: 22px 22px 24px;
+      backdrop-filter: blur(8px);
+    }
+    .card h3 { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+    .icon-dot {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, rgba(34,211,238,0.18), rgba(139,92,246,0.18));
+      border: 1px solid rgba(34,211,238,0.25);
+      color: var(--cyan);
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+    .steps-visual {
+      margin: 8px auto 32px;
+      max-width: 640px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--stroke);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35), 0 0 40px rgba(139,92,246,0.12);
+    }
+    .step-list { display: grid; gap: 14px; }
+    .step {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 14px;
+      align-items: start;
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      padding: 18px 18px 18px 16px;
+    }
+    .step-num {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #041018;
+      background: linear-gradient(135deg, var(--cyan), #6EE7F9 55%, var(--violet));
+    }
+    .step h3 { font-size: 1.02rem; margin-bottom: 4px; }
+    .step p { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+    .kit-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .check {
+      flex: 0 0 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(34,211,238,0.16);
+      color: var(--cyan);
+      font-weight: 800;
+      margin-top: 1px;
+    }
+    .kit-item h3 { font-size: 1rem; margin-bottom: 4px; }
+    .kit-item p { color: var(--muted); font-size: 0.9rem; font-weight: 500; }
+    .addon {
+      display: grid;
+      gap: 20px;
+      align-items: center;
+      background:
+        linear-gradient(180deg, rgba(139,92,246,0.10), rgba(34,211,238,0.05));
+      border: 1px solid rgba(139,92,246,0.35);
+      border-radius: 24px;
+      padding: 28px 24px;
+    }
+    .price-tag {
+      display: inline-block;
+      background: rgba(139,92,246,0.18);
+      color: #E9D5FF;
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      padding: 6px 12px;
+      margin-bottom: 12px;
+    }
+    .audience { grid-template-columns: 1fr; }
+    .audience .card { text-align: left; }
+    details.faq {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 16px;
+      padding: 0 18px;
+      margin-bottom: 10px;
+    }
+    details.faq summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--white);
+      padding: 16px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after {
+      content: "+";
+      color: var(--cyan);
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1;
+    }
+    details.faq[open] summary::after { content: "–"; }
+    details.faq p {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      padding: 0 0 16px;
+    }
+    .cta-final {
+      text-align: center;
+      padding: 56px 24px;
+      border-radius: 28px;
+      background:
+        radial-gradient(500px 200px at 20% 0%, rgba(34,211,238,0.16), transparent 70%),
+        radial-gradient(500px 200px at 90% 100%, rgba(139,92,246,0.18), transparent 70%),
+        var(--card);
+      border: 1px solid var(--stroke);
+    }
+    .cta-final h2 { margin-bottom: 12px; }
+    .cta-final .lede { margin: 0 auto 26px; }
+    footer {
+      padding: 36px 0 120px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    footer strong { color: var(--white); font-weight: 800; letter-spacing: 0.12em; display: block; margin-bottom: 8px; }
+    footer a { color: var(--cyan); text-decoration: none; }
+    .sticky-cta { display: none; }
+    @media (min-width: 700px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .kit-grid, .audience, .grid-2 { grid-template-columns: 1fr 1fr; }
+      .addon { grid-template-columns: 1.4fr auto; padding: 32px 36px; text-align: left; }
+      .hero { padding: 56px 0 80px; }
+      header { padding-top: 28px; }
+    }
+    @media (max-width: 699px) {
+      .wrap { width: min(var(--max), calc(100% - 32px)); }
+      .sticky-cta {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 40;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+        background: linear-gradient(180deg, rgba(5,8,20,0), rgba(5,8,20,0.92) 28%, #050814 100%);
+        justify-content: center;
+      }
+      .sticky-cta .btn { width: 100%; max-width: 440px; }
+      footer { padding-bottom: 108px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="logo.webp" width="52" height="52" alt="AUTOMATE">
+        <span class="brand-name">AUTOMATE</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Digital Automation Kit</p>
+        <h1>Turn Comments Into Sales on Autopilot</h1>
+        <p class="subhead">Ready-to-use DM scripts, checkout setup, and email sequences — so every comment can become a DM, every DM a checkout, and every buyer gets their product by email.</p>
+        <a class="btn btn-lg" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
+        <p class="fineprint">Instant digital delivery by email. Optional $17 Swipe Pack available at checkout.</p>
+      </div>
+    </section>
+
+    <section id="problem">
+      <div class="wrap">
+        <p class="section-kicker">The problem</p>
+        <h2>Still doing sales one message at a time?</h2>
+        <p class="lede">If you sell through comments and DMs, the busywork adds up fast. The kit is a playbook for taking that manual loop off your plate.</p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-dot">01</div>
+            <h3>Replying to every DM by hand</h3>
+            <p>The same questions, the same links, typed out again and again after every comment.</p>
+          </article>
+          <article class="card">
+            <div class="icon-dot">02</div>
+            <h3>Sending payment links one by one</h3>
+            <p>Checkout happens only when you have time to copy a link and chase the reply.</p>
+          </article>
+          <article class="card">
+            <div class="icon-dot">03</div>
+            <h3>Delivering each order yourself</h3>
+            <p>After someone pays, you still have to find the file and email it over by hand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <p class="section-kicker">How it works</p>
+        <h2>Comment. DM. Checkout. Delivered.</h2>
+        <p class="lede">This is the flow the kit walks you through building — from a keyword comment to a product in your buyer’s inbox.</p>
+        <div class="steps-visual">
+          <img src="steps.webp" width="1000" height="1000" alt="Four-step flow: Comment, Instant DM, Checkout, then delivered by email.">
+        </div>
+        <div class="step-list">
+          <article class="step">
+            <div class="step-num">1</div>
+            <div>
+              <h3>Comment</h3>
+              <p>Someone comments a keyword, like AUTOMATE, on your post or Reel.</p>
+            </div>
+          </article>
+          <article class="step">
+            <div class="step-num">2</div>
+            <div>
+              <h3>Instant DM</h3>
+              <p>They receive an automatic DM with your offer and a link to checkout.</p>
+            </div>
+          </article>
+          <article class="step">
+            <div class="step-num">3</div>
+            <div>
+              <h3>Checkout</h3>
+              <p>They pay on a Stripe checkout page — no back-and-forth needed from you.</p>
+            </div>
+          </article>
+          <article class="step">
+            <div class="step-num">4</div>
+            <div>
+              <h3>Delivered by email</h3>
+              <p>The product is sent to their inbox automatically after payment.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="inside">
+      <div class="wrap">
+        <p class="section-kicker">What’s inside</p>
+        <h2>A playbook you can follow, start to finish</h2>
+        <p class="lede">The Digital Automation Kit is a practical PDF playbook with the scripts, setup steps, and checklists to put this system in place yourself.</p>
+        <div class="kit-grid">
+          <article class="kit-item">
+            <div class="check" aria-hidden="true">✓</div>
+            <div>
+              <h3>ManyChat comment-to-DM flow and DM scripts</h3>
+              <p>The flow structure and message scripts to turn a comment into an instant DM.</p>
+            </div>
+          </article>
+          <article class="kit-item">
+            <div class="check" aria-hidden="true">✓</div>
+            <div>
+              <h3>Stripe checkout and payment link setup</h3>
+              <p>Step-by-step guidance for creating a checkout and payment link for your offer.</p>
+            </div>
+          </article>
+          <article class="kit-item">
+            <div class="check" aria-hidden="true">✓</div>
+            <div>
+              <h3>Webhook delivery automation</h3>
+              <p>How to connect payment to automatic delivery so buyers receive the product without you sending it manually.</p>
+            </div>
+          </article>
+          <article class="kit-item">
+            <div class="check" aria-hidden="true">✓</div>
+            <div>
+              <h3>A 6-email onboarding sequence</h3>
+              <p>Ready-to-use emails you can copy and adapt after someone buys.</p>
+            </div>
+          </article>
+          <article class="kit-item">
+            <div class="check" aria-hidden="true">✓</div>
+            <div>
+              <h3>Launch checklist</h3>
+              <p>A punch-list so you can go live without missing a setup step.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="addon">
+      <div class="wrap">
+        <div class="addon">
+          <div>
+            <span class="price-tag">Optional add-on · $17</span>
+            <h2>Done-For-You Swipe Pack</h2>
+            <p class="lede" style="margin-bottom:0">Want extra copy you can paste in? Add the Swipe Pack at checkout for more ready-to-use message swipes. It’s optional — you can buy the $37 kit on its own.</p>
+          </div>
+          <a class="btn" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="for">
+      <div class="wrap">
+        <p class="section-kicker">Who it’s for</p>
+        <h2>Built for people who sell in comments and DMs</h2>
+        <div class="audience">
+          <article class="card">
+            <h3>Creators</h3>
+            <p>If you post regularly and sell a digital product, this playbook shows how to turn those comments into a checkout flow.</p>
+          </article>
+          <article class="card">
+            <h3>Coaches</h3>
+            <p>Use it to send program details and a payment link automatically, instead of typing the same reply to every inquiry.</p>
+          </article>
+          <article class="card">
+            <h3>Small businesses</h3>
+            <p>If customers reach you in DMs, the kit walks you through automating the reply, the checkout, and the delivery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <p class="section-kicker">FAQ</p>
+        <h2>Common questions</h2>
+        <details class="faq">
+          <summary>What do I actually get?</summary>
+          <p>A digital playbook (PDF) covering the ManyChat comment-to-DM flow and DM scripts, Stripe checkout and payment link setup, webhook delivery automation, a 6-email onboarding sequence, and a launch checklist.</p>
+        </details>
+        <details class="faq">
+          <summary>How do I receive the kit?</summary>
+          <p>It’s delivered instantly by email after you check out, so you can download it right away.</p>
+        </details>
+        <details class="faq">
+          <summary>Is this a physical product?</summary>
+          <p>No. It’s a digital product, so there’s no shipping and nothing to wait on in the mail.</p>
+        </details>
+        <details class="faq">
+          <summary>What is the $17 Swipe Pack?</summary>
+          <p>An optional add-on offered at checkout with extra done-for-you message swipes. You can skip it and purchase only the $37 kit.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you set this up for me?</summary>
+          <p>No. The kit is a playbook with scripts and setup steps so you can put the system in place yourself.</p>
+        </details>
+        <details class="faq">
+          <summary>How can I get in touch?</summary>
+          <p>Email <a href="mailto:banana.ban6684@gmail.com">banana.ban6684@gmail.com</a> and we’ll help.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta-final">
+          <h2>Get the kit and set it up your way</h2>
+          <p class="lede">The Digital Automation Kit is $37. Instant delivery by email. Add the $17 Swipe Pack at checkout if you want it.</p>
+          <a class="btn btn-lg" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>AUTOMATE</strong>
+      <p>Digital Automation Kit</p>
+      <p style="margin-top:8px">Questions? <a href="mailto:banana.ban6684@gmail.com">banana.ban6684@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" aria-label="Buy the kit">
+    <a class="btn" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
+  </div>
+</body>
+</html>
