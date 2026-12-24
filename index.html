@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Digital Automation Kit | AUTOMATE</title>
-  <meta name="description" content="Turn comments into sales on autopilot. The Digital Automation Kit includes ManyChat DM scripts, Stripe checkout setup, delivery automation, a 6-email sequence, and a launch checklist. $37.">
+  <title>Turn Comments Into Paid Orders Automatically | Digital Automation Kit</title>
+  <meta name="description" content="Turn comments into paid orders automatically. The Digital Automation Kit: a 14-page PDF playbook plus START-HERE.txt with ManyChat DM scripts, checkout setup, delivery automation, a 6-email sequence, and a launch checklist. $37 USD one-time, instant PDF delivery via Digistore24 Download Vault, 60-day money-back guarantee.">
   <meta name="theme-color" content="#050814">
-  <link rel="canonical" href="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/">
+  <link rel="canonical" href="https://automategivv.online/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/">
-  <meta property="og:title" content="Digital Automation Kit | AUTOMATE">
-  <meta property="og:description" content="Turn comments into sales on autopilot. Ready-to-use DM scripts, checkout setup, and email sequences for $37.">
-  <meta property="og:image" content="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/og.jpg">
+  <meta property="og:url" content="https://automategivv.online/">
+  <meta property="og:title" content="Turn Comments Into Paid Orders Automatically | Digital Automation Kit">
+  <meta property="og:description" content="The Digital Automation Kit: ready-to-use DM scripts, checkout setup, and email sequences. $37 USD one-time. 60-day money-back guarantee.">
+  <meta property="og:image" content="https://automategivv.online/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Digital Automation Kit | AUTOMATE">
-  <meta name="twitter:description" content="Turn comments into sales on autopilot. Ready-to-use DM scripts, checkout setup, and email sequences for $37.">
-  <meta name="twitter:image" content="https://catdogcatdogmeowpaw-commits.github.io/automate-kit/og.jpg">
+  <meta name="twitter:title" content="Turn Comments Into Paid Orders Automatically | Digital Automation Kit">
+  <meta name="twitter:description" content="The Digital Automation Kit: ready-to-use DM scripts, checkout setup, and email sequences. $37 USD one-time. 60-day money-back guarantee.">
+  <meta name="twitter:image" content="https://automategivv.online/og.jpg">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/intro-poster.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #050814;
@@ -28,6 +29,7 @@
       --cyan: #22D3EE;
       --cyan-2: #67E8F9;
       --violet: #8B5CF6;
+      --lime: #A3E635;
       --white: #ffffff;
       --text: #E8EEF8;
       --muted: #9AA8C2;
@@ -45,6 +47,7 @@
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
+      overflow-x: hidden;
     }
     body::before {
       content: "";
@@ -59,11 +62,10 @@
         linear-gradient(180deg, #050814 0%, #070c1a 40%, #0a1224 100%);
     }
     a { color: var(--cyan); }
-    img { max-width: 100%; height: auto; display: block; }
+    img, video { max-width: 100%; display: block; }
+    img { height: auto; }
     .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
-    header {
-      padding: 22px 0 0;
-    }
+    header { padding: 18px 0 0; }
     .brand {
       display: flex;
       align-items: center;
@@ -72,17 +74,33 @@
       color: var(--white);
     }
     .brand img {
-      width: 52px;
-      height: 52px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       box-shadow: 0 0 24px rgba(34,211,238,0.25);
     }
-    .brand-name {
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      font-size: 0.95rem;
+    .brand-name { font-weight: 800; letter-spacing: 0.14em; font-size: 0.95rem; }
+    .brand-handle { margin-left: auto; font-size: 0.8rem; font-weight: 700; color: var(--lime); letter-spacing: 0.04em; }
+
+    /* Hero */
+    .hero { padding: 26px 0 56px; text-align: center; }
+    .video-frame {
+      position: relative;
+      width: min(100%, 960px);
+      margin: 0 auto 30px;
+      aspect-ratio: 16 / 9;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #0b0f08;
+      border: 1px solid rgba(163,230,53,0.22);
+      box-shadow: 0 24px 70px rgba(0,0,0,0.5), 0 0 0 6px rgba(255,255,255,0.025), 0 0 60px rgba(139,92,246,0.14);
     }
-    .hero { padding: 36px 0 64px; text-align: center; }
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #0b0f08;
+    }
     .eyebrow {
       display: inline-block;
       font-size: 0.75rem;
@@ -90,21 +108,52 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--cyan);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     h1, h2, h3 { color: var(--white); letter-spacing: -0.03em; line-height: 1.12; }
     h1 {
       font-size: clamp(2.05rem, 8.2vw, 3.7rem);
       font-weight: 800;
-      max-width: 16ch;
+      max-width: 17ch;
       margin: 0 auto 18px;
+    }
+    h1 .hl {
+      background: linear-gradient(90deg, var(--cyan), #A5F3FC 50%, #C4B5FD);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
     .subhead {
       font-size: clamp(1rem, 2.4vw, 1.15rem);
       color: var(--muted);
       font-weight: 500;
-      max-width: 40rem;
-      margin: 0 auto 28px;
+      max-width: 42rem;
+      margin: 0 auto 22px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 0 auto 24px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--stroke);
+    }
+    .badge svg { width: 18px; height: 18px; flex: 0 0 18px; }
+    .badge-guarantee {
+      color: #D9F99D;
+      background: rgba(163,230,53,0.10);
+      border-color: rgba(163,230,53,0.38);
     }
     .btn {
       display: inline-flex;
@@ -123,12 +172,24 @@
     .btn:hover { background: var(--cyan-2); transform: translateY(-1px); }
     .btn:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
     .btn-lg { min-width: min(100%, 320px); padding: 18px 36px; font-size: 1.08rem; }
+    .cta-block { display: flex; flex-direction: column; align-items: center; }
+    .cta-note {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+      text-align: center;
+      line-height: 1.5;
+    }
     .fineprint {
-      margin-top: 14px;
-      font-size: 0.85rem;
+      margin-top: 8px;
+      font-size: 0.82rem;
       color: var(--muted);
       font-weight: 500;
+      text-align: center;
     }
+    .fineprint a { color: var(--muted); }
+
     section { padding: 24px 0 64px; }
     .section-kicker {
       font-size: 0.75rem;
@@ -217,15 +278,101 @@
     }
     .kit-item h3 { font-size: 1rem; margin-bottom: 4px; }
     .kit-item p { color: var(--muted); font-size: 0.9rem; font-weight: 500; }
+
+    /* Offer / covers */
+    .offer {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+      background:
+        radial-gradient(600px 260px at 0% 0%, rgba(34,211,238,0.12), transparent 70%),
+        radial-gradient(600px 260px at 100% 100%, rgba(139,92,246,0.14), transparent 70%),
+        var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 28px;
+      padding: 28px 22px;
+    }
+    .covers {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      align-items: end;
+      max-width: 440px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .cover { text-align: center; }
+    .cover img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 18px 44px rgba(0,0,0,0.5);
+    }
+    .cover figcaption {
+      margin-top: 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    .offer h2 { margin-bottom: 10px; }
+    .offer .price-line { font-size: 1.05rem; font-weight: 700; color: var(--white); margin-bottom: 16px; }
+    .offer .price-line span { color: var(--cyan); }
+    .offer ul { list-style: none; display: grid; gap: 10px; margin-bottom: 18px; }
+    .offer li {
+      position: relative;
+      padding-left: 30px;
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .offer li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 0.75rem;
+      font-weight: 800;
+      background: rgba(34,211,238,0.16);
+      color: var(--cyan);
+    }
+    .offer li strong { color: var(--text); }
+    .offer-facts {
+      display: grid;
+      gap: 8px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(5,8,20,0.45);
+      border: 1px solid var(--stroke);
+      margin-bottom: 22px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .offer-facts strong { color: var(--text); }
+    .offer .cta-block { align-items: flex-start; }
+    .offer .cta-note, .offer .fineprint { text-align: left; }
+
     .addon {
       display: grid;
-      gap: 20px;
+      gap: 22px;
       align-items: center;
       background:
         linear-gradient(180deg, rgba(139,92,246,0.10), rgba(34,211,238,0.05));
       border: 1px solid rgba(139,92,246,0.35);
       border-radius: 24px;
       padding: 28px 24px;
+    }
+    .addon-cover { width: 150px; margin: 0 auto; }
+    .addon-cover img {
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 14px 36px rgba(0,0,0,0.45);
     }
     .price-tag {
       display: inline-block;
@@ -239,8 +386,41 @@
       padding: 6px 12px;
       margin-bottom: 12px;
     }
+    .addon h2 { font-size: clamp(1.4rem, 3.6vw, 1.9rem); }
+    .addon-cta { text-align: center; }
     .audience { grid-template-columns: 1fr; }
     .audience .card { text-align: left; }
+
+    /* Guarantee */
+    .guarantee {
+      display: grid;
+      gap: 18px;
+      align-items: center;
+      text-align: center;
+      padding: 30px 22px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(163,230,53,0.08), rgba(34,211,238,0.04));
+      border: 1px solid rgba(163,230,53,0.30);
+    }
+    .seal {
+      width: 118px;
+      height: 118px;
+      margin: 0 auto;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: #0b1404;
+      background: radial-gradient(circle at 30% 25%, #D9F99D, #A3E635 55%, #65A30D);
+      box-shadow: 0 0 0 6px rgba(163,230,53,0.12), 0 14px 34px rgba(0,0,0,0.35);
+      line-height: 1.05;
+    }
+    .seal b { display: block; font-size: 1.9rem; font-weight: 800; letter-spacing: -0.03em; }
+    .seal small { display: block; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+    .guarantee h2 { font-size: clamp(1.4rem, 3.6vw, 1.9rem); margin-bottom: 8px; }
+    .guarantee p { color: var(--muted); font-weight: 500; max-width: 40rem; }
+    .guarantee p a { color: var(--cyan); }
+
     details.faq {
       background: var(--card);
       border: 1px solid var(--stroke);
@@ -286,6 +466,19 @@
     }
     .cta-final h2 { margin-bottom: 12px; }
     .cta-final .lede { margin: 0 auto 26px; }
+    .cta-final .badges { margin-bottom: 22px; }
+
+    .free-guide {
+      text-align: center;
+      padding: 26px 20px;
+      border-radius: 20px;
+      border: 1px dashed rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.02);
+    }
+    .free-guide p { color: var(--muted); font-weight: 500; margin-bottom: 8px; }
+    .free-guide a { font-weight: 800; text-decoration: none; font-size: 1.02rem; }
+    .free-guide a:hover { text-decoration: underline; }
+
     footer {
       padding: 36px 0 120px;
       text-align: center;
@@ -293,40 +486,68 @@
       font-size: 0.85rem;
       font-weight: 500;
     }
-    footer strong { color: var(--white); font-weight: 800; letter-spacing: 0.12em; display: block; margin-bottom: 8px; }
+    footer strong { color: var(--white); font-weight: 800; letter-spacing: 0.12em; display: block; margin-bottom: 6px; }
     footer a { color: var(--cyan); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      margin: 16px 0 14px;
+      list-style: none;
+    }
+    .footer-links a { font-weight: 700; }
+    .reseller { max-width: 44rem; margin: 0 auto 10px; font-size: 0.8rem; }
+    .disclaimer { max-width: 44rem; margin: 0 auto; font-size: 0.76rem; opacity: 0.85; }
+    .ds24-badge { margin-top: 18px; }
+
     .sticky-cta { display: none; }
     @media (min-width: 700px) {
       .grid-3 { grid-template-columns: repeat(3, 1fr); }
       .kit-grid, .audience, .grid-2 { grid-template-columns: 1fr 1fr; }
-      .addon { grid-template-columns: 1.4fr auto; padding: 32px 36px; text-align: left; }
-      .hero { padding: 56px 0 80px; }
-      header { padding-top: 28px; }
+      .addon { grid-template-columns: 150px 1fr auto; padding: 32px 36px; text-align: left; }
+      .addon-cover { margin: 0; }
+      .offer { grid-template-columns: 0.9fr 1.1fr; padding: 40px 40px; }
+      .guarantee { grid-template-columns: auto 1fr; text-align: left; padding: 32px 40px; gap: 28px; }
+      .hero { padding: 34px 0 72px; }
+      header { padding-top: 24px; }
     }
     @media (max-width: 699px) {
       .wrap { width: min(var(--max), calc(100% - 32px)); }
+      .video-frame { border-radius: 14px; margin-bottom: 24px; }
       .sticky-cta {
         display: flex;
+        flex-direction: column;
+        align-items: center;
         position: fixed;
         left: 0;
         right: 0;
         bottom: 0;
-        z-index: 40;
-        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-        background: linear-gradient(180deg, rgba(5,8,20,0), rgba(5,8,20,0.92) 28%, #050814 100%);
+        z-index: 2147483000;
+        padding: 10px 16px calc(8px + env(safe-area-inset-bottom));
+        background: linear-gradient(180deg, rgba(5,8,20,0), rgba(5,8,20,0.94) 26%, #050814 100%);
         justify-content: center;
       }
-      .sticky-cta .btn { width: 100%; max-width: 440px; }
-      footer { padding-bottom: 108px; }
+      .sticky-cta .btn { width: 100%; max-width: 440px; padding: 14px 24px; }
+      .sticky-cta .cta-note { margin-top: 6px; font-size: 0.68rem; }
+      footer { padding-bottom: 130px; }
     }
   </style>
+  <script data-goatcounter="https://automatewithgivv.goatcounter.com/count"
+          data-goatcounter-settings='{"no_events":true}'
+          async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
+  <noscript><img src="https://automatewithgivv.goatcounter.com/count?p=%2F" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;overflow:hidden"></noscript>
+
+
   <header>
     <div class="wrap">
       <a class="brand" href="#top">
         <img src="logo.webp" width="52" height="52" alt="AUTOMATE">
         <span class="brand-name">AUTOMATE</span>
+        <span class="brand-handle">@automategivv</span>
       </a>
     </div>
   </header>
@@ -334,11 +555,32 @@
   <main id="top">
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Digital Automation Kit</p>
-        <h1>Turn Comments Into Sales on Autopilot</h1>
-        <p class="subhead">Ready-to-use DM scripts, checkout setup, and email sequences — so every comment can become a DM, every DM a checkout, and every buyer gets their product by email.</p>
-        <a class="btn btn-lg" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
-        <p class="fineprint">Instant digital delivery by email. Optional $17 Swipe Pack available at checkout.</p>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="assets/intro-poster.png" width="1920" height="1080" aria-label="Digital Automation Kit intro video">
+            <source src="assets/automate-intro-16x9.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <p class="eyebrow">Digital Automation Kit · Automate with GIVV</p>
+        <h1>Turn Comments Into <span class="hl">Paid Orders</span> Automatically</h1>
+        <p class="subhead">A step-by-step PDF playbook for the comment → DM → checkout → delivery flow, so a keyword comment can turn into a paid order and a delivered download without you typing every reply by hand.</p>
+
+        <div class="badges">
+          <span class="badge badge-guarantee">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            60-Day Money-Back Guarantee
+          </span>
+          <span class="badge">Instant PDF delivery</span>
+          <span class="badge">$37 USD · one-time</span>
+        </div>
+
+        <!-- BUY CTA 1 of 4 (hero) -->
+        <div class="cta-block">
+          <a class="btn btn-lg" href="https://www.digistore24.com/product/800433" data-goatcounter-click="click-get-kit" data-goatcounter-title="Get the Kit">Get the Kit — $37</a>
+          <p class="cta-note">Instant access via Digistore24 Download Vault · 60-day money-back guarantee</p>
+          <p class="fineprint">Optional $17 Done-For-You Swipe Pack available at checkout.</p>
+        </div>
       </div>
     </section>
 
@@ -373,7 +615,7 @@
         <h2>Comment. DM. Checkout. Delivered.</h2>
         <p class="lede">This is the flow the kit walks you through building — from a keyword comment to a product in your buyer’s inbox.</p>
         <div class="steps-visual">
-          <img src="steps.webp" width="1000" height="1000" alt="Four-step flow: Comment, Instant DM, Checkout, then delivered by email.">
+          <img src="steps.webp" width="1000" height="1000" alt="Four-step flow: Comment, Instant DM, Checkout, then delivered by email." loading="lazy">
         </div>
         <div class="step-list">
           <article class="step">
@@ -394,7 +636,7 @@
             <div class="step-num">3</div>
             <div>
               <h3>Checkout</h3>
-              <p>They pay on a Stripe checkout page — no back-and-forth needed from you.</p>
+              <p>They pay on a checkout page — no back-and-forth needed from you.</p>
             </div>
           </article>
           <article class="step">
@@ -424,7 +666,7 @@
           <article class="kit-item">
             <div class="check" aria-hidden="true">✓</div>
             <div>
-              <h3>Stripe checkout and payment link setup</h3>
+              <h3>Checkout and payment link setup</h3>
               <p>Step-by-step guidance for creating a checkout and payment link for your offer.</p>
             </div>
           </article>
@@ -449,6 +691,46 @@
               <p>A punch-list so you can go live without missing a setup step.</p>
             </div>
           </article>
+          <article class="kit-item">
+            <div class="check" aria-hidden="true">✓</div>
+            <div>
+              <h3>START-HERE.txt included</h3>
+              <p>A quick orientation file that tells you what is in the download and where to begin.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="offer">
+      <div class="wrap">
+        <div class="offer">
+          <div class="covers">
+            <figure class="cover">
+              <img src="assets/kit-cover-01.png" width="910" height="1287" alt="Front cover of the Digital Automation Kit PDF." loading="lazy">
+              <figcaption>Digital Automation Kit · $37</figcaption>
+            </figure>
+            <figure class="cover">
+              <img src="assets/swipe-cover-01.png" width="910" height="1287" alt="Front cover of the optional Done-For-You Swipe Pack PDF." loading="lazy">
+              <figcaption>Optional Swipe Pack · $17</figcaption>
+            </figure>
+          </div>
+          <div>
+            <p class="section-kicker">The offer</p>
+            <h2>Digital Automation Kit</h2>
+            <p class="price-line"><span>$37 USD</span> · one-time payment · digital download</p>
+            <ul>
+              <li><strong>Digital Automation Kit.pdf</strong> — 14-page step-by-step PDF playbook</li>
+              <li><strong>START-HERE.txt</strong> — what is in the download and where to begin</li>
+              <li>Optional add-on: <strong>Done-For-You Swipe Pack</strong> ($17, 10-page PDF), available at checkout</li>
+            </ul>
+            <div class="offer-facts">
+              <div><strong>Price:</strong> $37 USD, one-time payment (optional $17 Swipe Pack add-on at checkout).</div>
+              <div><strong>Delivery:</strong> instant digital PDF download via the Digistore24 Download Vault, with a download link shown after checkout and sent by email.</div>
+              <div><strong>Refunds:</strong> 60-day money-back guarantee, handled by Digistore24. See the <a href="refund.html">60-Day Refund Policy</a>.</div>
+            </div>
+
+          </div>
         </div>
       </div>
     </section>
@@ -456,12 +738,19 @@
     <section id="addon">
       <div class="wrap">
         <div class="addon">
+          <div class="addon-cover">
+            <img src="assets/swipe-cover-01.png" width="910" height="1287" alt="Front cover of the Done-For-You Swipe Pack PDF." loading="lazy">
+          </div>
           <div>
             <span class="price-tag">Optional add-on · $17</span>
             <h2>Done-For-You Swipe Pack</h2>
-            <p class="lede" style="margin-bottom:0">Want extra copy you can paste in? Add the Swipe Pack at checkout for more ready-to-use message swipes. It’s optional — you can buy the $37 kit on its own.</p>
+            <p class="lede" style="margin-bottom:0">A 10-page PDF of ready-to-paste hooks, DM scripts, emails, bump copy, and upsells. Add it at checkout if you want it — it’s optional, and you can buy the $37 kit on its own.</p>
           </div>
-          <a class="btn" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
+          <div class="addon-cta">
+            <!-- BUY CTA 2 of 4 (add-on) -->
+            <a class="btn" href="https://www.digistore24.com/product/800433" data-goatcounter-click="click-get-kit" data-goatcounter-title="Get the Kit">Get the Kit — $37</a>
+            <p class="cta-note">Instant access via Digistore24 Download Vault · 60-day money-back guarantee</p>
+          </div>
         </div>
       </div>
     </section>
@@ -487,17 +776,41 @@
       </div>
     </section>
 
+    <section id="guarantee">
+      <div class="wrap">
+        <div class="guarantee">
+          <div class="seal" aria-hidden="true"><div><small>Money-back</small><b>60</b><small>Day guarantee</small></div></div>
+          <div>
+            <h2>60-Day Money-Back Guarantee</h2>
+            <p>Try the Digital Automation Kit for 60 days. If it isn’t right for you, request a refund within 60 days of purchase and you’ll get your money back. Refunds are handled directly by Digistore24. Full details in the <a href="refund.html">60-Day Refund Policy</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="faq">
       <div class="wrap">
         <p class="section-kicker">FAQ</p>
         <h2>Common questions</h2>
         <details class="faq">
           <summary>What do I actually get?</summary>
-          <p>A digital playbook (PDF) covering the ManyChat comment-to-DM flow and DM scripts, Stripe checkout and payment link setup, webhook delivery automation, a 6-email onboarding sequence, and a launch checklist.</p>
+          <p>The Digital Automation Kit download: a 14-page PDF playbook covering the ManyChat comment-to-DM flow and DM scripts, checkout and payment link setup, webhook delivery automation, a 6-email onboarding sequence, and a launch checklist — plus START-HERE.txt.</p>
         </details>
         <details class="faq">
           <summary>How do I receive the kit?</summary>
-          <p>It’s delivered instantly by email after you check out, so you can download it right away.</p>
+          <p>Instantly, as a digital PDF download through the Digistore24 Download Vault. After checkout, your download link is shown on the confirmation page and sent to your email, so you can download it right away.</p>
+        </details>
+        <details class="faq">
+          <summary>How much does it cost?</summary>
+          <p>The Digital Automation Kit is $37 USD, paid once. The Done-For-You Swipe Pack is an optional $17 USD add-on at checkout.</p>
+        </details>
+        <details class="faq">
+          <summary>Is checkout secure?</summary>
+          <p>Yes. Checkout is handled securely by Digistore24, our online reseller. Digistore24 processes your payment, so your payment details are entered on Digistore24’s secure order form.</p>
+        </details>
+        <details class="faq">
+          <summary>What is your refund policy?</summary>
+          <p>Every order comes with a 60-day money-back guarantee. If you’re not happy, request a refund within 60 days of purchase and it will be handled directly by Digistore24. See the <a href="refund.html">60-Day Refund Policy</a>.</p>
         </details>
         <details class="faq">
           <summary>Is this a physical product?</summary>
@@ -505,7 +818,7 @@
         </details>
         <details class="faq">
           <summary>What is the $17 Swipe Pack?</summary>
-          <p>An optional add-on offered at checkout with extra done-for-you message swipes. You can skip it and purchase only the $37 kit.</p>
+          <p>An optional 10-page PDF add-on offered at checkout with extra done-for-you message swipes. You can skip it and purchase only the $37 kit.</p>
         </details>
         <details class="faq">
           <summary>Do you set this up for me?</summary>
@@ -513,7 +826,7 @@
         </details>
         <details class="faq">
           <summary>How can I get in touch?</summary>
-          <p>Email <a href="mailto:banana.ban6684@gmail.com">banana.ban6684@gmail.com</a> and we’ll help.</p>
+          <p>Email <a href="mailto:support@automategivv.online">support@automategivv.online</a> or message <a href="https://www.instagram.com/automategivv/" target="_blank" rel="noopener">@automategivv</a> on Instagram and we’ll help.</p>
         </details>
       </div>
     </section>
@@ -521,9 +834,28 @@
     <section>
       <div class="wrap">
         <div class="cta-final">
-          <h2>Get the kit and set it up your way</h2>
-          <p class="lede">The Digital Automation Kit is $37. Instant delivery by email. Add the $17 Swipe Pack at checkout if you want it.</p>
-          <a class="btn btn-lg" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
+          <h2>Turn comments into paid orders — automatically</h2>
+          <p class="lede">The Digital Automation Kit is $37 USD, one-time. Instant PDF delivery via the Digistore24 Download Vault. Add the $17 Swipe Pack at checkout if you want it.</p>
+          <div class="badges">
+            <span class="badge badge-guarantee">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+              60-Day Money-Back Guarantee
+            </span>
+          </div>
+          <!-- BUY CTA 3 of 4 (final) -->
+          <div class="cta-block">
+            <a class="btn btn-lg" href="https://www.digistore24.com/product/800433" data-goatcounter-click="click-get-kit" data-goatcounter-title="Get the Kit">Get the Kit — $37</a>
+            <p class="cta-note">Instant access via Digistore24 Download Vault · 60-day money-back guarantee</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="free-guide" style="padding-top:0">
+      <div class="wrap">
+        <div class="free-guide">
+          <p>Not ready for the full kit?</p>
+          <a href="https://automatescripts.surge.sh/">Grab the free starter guide →</a>
         </div>
       </div>
     </section>
@@ -532,13 +864,66 @@
   <footer>
     <div class="wrap">
       <strong>AUTOMATE</strong>
-      <p>Digital Automation Kit</p>
-      <p style="margin-top:8px">Questions? <a href="mailto:banana.ban6684@gmail.com">banana.ban6684@gmail.com</a></p>
+      <p>Automate with GIVV · Digital Automation Kit · <a href="https://www.instagram.com/automategivv/" target="_blank" rel="noopener">@automategivv</a></p>
+      <p style="margin-top:8px">Questions? <a href="mailto:support@automategivv.online">support@automategivv.online</a></p>
+      <ul class="footer-links">
+        <li><a href="imprint.html">Imprint / Contact</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="refund.html">60-Day Refund Policy</a></li>
+      </ul>
+      <p class="reseller">The order process is conducted by our online reseller Digistore24 Inc. (US) / Digistore24 GmbH.</p>
+      <p class="disclaimer">Digital products only. Results depend on your own effort, audience, and offer; no income or sales results are promised or guaranteed.</p>
+      <div class="ds24-badge">
+        <!-- Begin of Digistore24 Trusted Badge Code -->
+        <script type="text/javascript" src="https://www.digistore24.com/trusted-badge/50737/aGWxCK7M1YYgYpO/salespage"></script>
+        <!-- End of Digistore24 Trusted Badge Code -->
+      </div>
     </div>
   </footer>
 
+  <!-- BUY CTA 4 of 4 (mobile sticky) -->
   <div class="sticky-cta" aria-label="Buy the kit">
-    <a class="btn" href="https://buy.stripe.com/3cI6oA2712jteBRdROfjG01">Get the Kit — $37</a>
+    <a class="btn" href="https://www.digistore24.com/product/800433" data-goatcounter-click="click-get-kit" data-goatcounter-title="Get the Kit">Get the Kit — $37</a>
+    <p class="cta-note">Instant access via Digistore24 Download Vault · 60-day money-back guarantee</p>
   </div>
+
+  <script>
+    (function () {
+      var endpoint = "https://automatewithgivv.goatcounter.com/count";
+      function trackGetKitClick() {
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count({
+            path: "click-get-kit",
+            title: "Get the Kit",
+            event: true
+          });
+          return;
+        }
+        var url = endpoint + "?p=" + encodeURIComponent("click-get-kit") +
+          "&t=" + encodeURIComponent("Get the Kit") +
+          "&e=true&rnd=" + Math.random().toString(36).slice(2, 8);
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon(url);
+        } else {
+          var img = document.createElement("img");
+          img.src = url;
+          img.alt = "";
+          img.width = 1;
+          img.height = 1;
+          img.style.position = "absolute";
+          img.style.width = "1px";
+          img.style.height = "1px";
+        }
+      }
+      document.addEventListener("click", function (e) {
+        var n = e.target;
+        if (!n) return;
+        var a = (n.closest && n.closest("a[data-goatcounter-click='click-get-kit']")) || null;
+        if (!a) return;
+        trackGetKitClick();
+      }, true);
+    })();
+  </script>
 </body>
 </html>
