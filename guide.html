@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>5 Comment-to-DM Scripts | AUTOMATE</title>
+  <meta name="description" content="Get 5 ready-to-paste ManyChat comment-to-DM scripts — trigger word, public reply, DM, and button — so you can send the right link without typing it after every comment.">
+  <meta name="theme-color" content="#050814">
+  <link rel="canonical" href="https://automategivv.online/guide.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://automategivv.online/guide.html">
+  <meta property="og:title" content="Get 5 comment-to-DM scripts | AUTOMATE">
+  <meta property="og:description" content="Ready-to-paste ManyChat scripts — trigger word, public reply, DM, and button — so you can send the right link without typing it after every comment.">
+  <meta property="og:image" content="https://automategivv.online/preview-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Get 5 comment-to-DM scripts | AUTOMATE">
+  <meta name="twitter:description" content="Ready-to-paste ManyChat scripts — trigger word, public reply, DM, and button — so you can send the right link without typing it after every comment.">
+  <meta name="twitter:image" content="https://automategivv.online/preview-cover.png">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050814;
+      --navy: #0a1224;
+      --cyan: #22D3EE;
+      --cyan-2: #67E8F9;
+      --violet: #8B5CF6;
+      --white: #ffffff;
+      --text: #E8EEF8;
+      --muted: #9AA8C2;
+      --card: rgba(255,255,255,0.045);
+      --stroke: rgba(255,255,255,0.10);
+      --radius: 20px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Montserrat, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background:
+        radial-gradient(900px 500px at 10% -10%, rgba(34,211,238,0.16), transparent 60%),
+        radial-gradient(800px 520px at 100% 8%, rgba(139,92,246,0.18), transparent 58%),
+        radial-gradient(700px 400px at 50% 110%, rgba(139,92,246,0.10), transparent 60%),
+        linear-gradient(180deg, #050814 0%, #070c1a 40%, #0a1224 100%);
+    }
+    a { color: var(--cyan); }
+    img { max-width: 100%; height: auto; display: block; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 22px 0 0; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 24px rgba(34,211,238,0.25);
+    }
+    .brand-name {
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      font-size: 0.95rem;
+    }
+    main { flex: 1; }
+    .hero { padding: 36px 0 72px; }
+    .layout {
+      display: grid;
+      gap: 36px;
+      align-items: start;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 18px;
+    }
+    h1, h2, h3 { color: var(--white); letter-spacing: -0.03em; line-height: 1.12; }
+    h1 {
+      font-size: clamp(1.85rem, 6.2vw, 3rem);
+      font-weight: 800;
+      max-width: 18ch;
+      margin: 0 0 18px;
+    }
+    .subhead {
+      font-size: clamp(1rem, 2.4vw, 1.15rem);
+      color: var(--muted);
+      font-weight: 500;
+      max-width: 40rem;
+      margin: 0 0 28px;
+    }
+    .bullets { list-style: none; display: grid; gap: 12px; margin: 0 0 8px; }
+    .bullets li {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 0.98rem;
+    }
+    .bullets li::before {
+      content: "";
+      width: 22px;
+      height: 22px;
+      margin-top: 3px;
+      border-radius: 50%;
+      background:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2322D3EE' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M20 6L9 17l-5-5'/></svg>") center / 14px 14px no-repeat,
+        rgba(34,211,238,0.14);
+      border: 1px solid rgba(34,211,238,0.28);
+    }
+    .form-card, .preview-card {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
+      padding: 24px;
+      backdrop-filter: blur(8px);
+    }
+    .form-card h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .form-card .lede {
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+    .field { margin-bottom: 14px; }
+    label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+    input[type="text"], input[type="email"] {
+      width: 100%;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--stroke);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--white);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+    input::placeholder { color: #6d7a94; }
+    input:focus {
+      outline: 2px solid var(--cyan);
+      outline-offset: 1px;
+      border-color: transparent;
+    }
+    .honey { position: absolute; left: -9999px; height: 0; overflow: hidden; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: var(--cyan);
+      color: #041018;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 1.05rem;
+      border: 0;
+      border-radius: 999px;
+      padding: 16px 32px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 8px 32px rgba(34,211,238,0.32);
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { background: var(--cyan-2); transform: translateY(-1px); }
+    .btn:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+    .fineprint {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 500;
+      text-align: center;
+    }
+    .preview-card { padding: 12px; }
+    .preview-card img {
+      width: 100%;
+      border-radius: 14px;
+    }
+    .preview-stack { display: grid; gap: 12px; }
+    footer {
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-align: center;
+    }
+    footer strong { color: var(--white); letter-spacing: 0.12em; font-size: 0.8rem; }
+    footer p { margin-top: 6px; }
+    @media (min-width: 860px) {
+      .layout { grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+      .form-card { max-width: 440px; }
+    }
+  </style>
+  <script data-goatcounter="https://automatewithgivv.goatcounter.com/count"
+          data-goatcounter-settings='{"no_events":true}'
+          async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <noscript><img src="https://automatewithgivv.goatcounter.com/count?p=%2Fguide" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;overflow:hidden"></noscript>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="https://automategivv.online/">
+        <img src="logo.png" width="52" height="52" alt="AUTOMATE">
+        <span class="brand-name">AUTOMATE</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap layout">
+        <div>
+          <p class="eyebrow">Free PDF</p>
+          <h1>Get 5 comment-to-DM scripts that send your link automatically</h1>
+          <p class="subhead">Ready-to-paste ManyChat scripts — trigger word, public reply, DM, and button — so you can send the right link without typing it after every comment.</p>
+          <ul class="bullets">
+            <li>Five keyword scripts you can paste into ManyChat: LINK, GUIDE, PRICE, LIST, and START</li>
+            <li>A short setup so you can turn one script on in about ten minutes</li>
+            <li>Written for creators, coaches, and small businesses who already sell in comments and DMs</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="form-card" id="optin">
+            <h2>Send the scripts to your inbox</h2>
+            <p class="lede">Enter your first name and email and we’ll take you to the download.</p>
+            <form action="https://formsubmit.co/644c2085acc0dc423c41c006db16d6a1" method="POST">
+              <input type="hidden" name="_next" value="https://automategivv.online/guide-thanks.html">
+              <input type="hidden" name="_subject" value="New 5 DM Scripts opt-in">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_replyto" value="">
+              <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="field">
+                <label for="name">First name</label>
+                <input id="name" type="text" name="name" autocomplete="given-name" required maxlength="80" placeholder="Alex">
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" autocomplete="email" required maxlength="200" placeholder="you@email.com">
+              </div>
+              <button class="btn" type="submit">Send me the free scripts</button>
+            </form>
+            <p class="fineprint">Free PDF. Instant download after you enter your email. No income claims — just scripts you can use.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: 0 0 72px;">
+      <div class="wrap">
+        <div class="preview-card">
+          <div class="preview-stack">
+            <img src="preview-cover.png" width="1200" height="auto" alt="Cover of the 5 Comment-to-DM Scripts PDF">
+            <img src="preview-scripts.png" width="1200" height="auto" alt="Preview of the ready-to-paste DM scripts inside the PDF">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>AUTOMATE</strong>
+      <p>A free resource from the Digital Automation Kit.</p>
+      <p><a href="https://automategivv.online/">See the $37 kit</a></p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var form = document.querySelector("form");
+      var email = document.getElementById("email");
+      var replyto = form && form.querySelector('input[name="_replyto"]');
+      if (!form || !email || !replyto) return;
+      form.addEventListener("submit", function () {
+        replyto.value = email.value;
+      });
+    })();
+  </script>
+</body>
+</html>
