@@ -529,9 +529,11 @@
         background: linear-gradient(180deg, rgba(5,8,20,0), rgba(5,8,20,0.94) 26%, #050814 100%);
         justify-content: center;
       }
+      .sticky-cta { transition: transform 0.2s ease, opacity 0.2s ease; }
+      .sticky-cta.is-hidden { opacity: 0; pointer-events: none; transform: translateY(100%); }
       .sticky-cta .btn { width: 100%; max-width: 440px; padding: 14px 24px; }
       .sticky-cta .cta-note { margin-top: 6px; font-size: 0.68rem; }
-      footer { padding-bottom: 130px; }
+      footer { padding-bottom: 48px; }
     }
   </style>
   <script data-goatcounter="https://automatewithgivv.goatcounter.com/count"
@@ -923,6 +925,17 @@
         if (!a) return;
         trackGetKitClick();
       }, true);
+    })();
+  </script>
+  <script>
+    (function () {
+      var sticky = document.querySelector(".sticky-cta");
+      var footer = document.querySelector("footer");
+      if (!sticky || !footer || !("IntersectionObserver" in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        sticky.classList.toggle("is-hidden", entries[0].isIntersecting);
+      }, { threshold: 0.05 });
+      io.observe(footer);
     })();
   </script>
 </body>
